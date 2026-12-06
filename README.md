@@ -32,8 +32,8 @@ Step 7: Save and run the application.
 Program to create and design an android application that draws basic graphical primitives on the screen.
 
 ```
-DEVELOPED BY : GURUPARAN G
-REGISTER NO  : 212224220030
+DEVELOPED BY : DEEPAK J G
+REGISTER NO  : 212224220019
 
 ```
 
